@@ -22,7 +22,6 @@
       "cover_image_url": "https://елбрус.рус/data/images/games/large/0b45c7fe0b704434.jpeg",
       "download_url": "https://github.com/luanti-org/luanti/releases/download/5.16.1/luanti-5.16.1-win64.zip",
       "executable_path": "luanti-5.16.1-win64/bin/luanti.exe",
-      "review": "https://raw.githubusercontent.com/AppleTT5/Achers-Game-Launcher-Data/main/reviews/minecraft.md",
       "size_mb": 20},
     {
       "id": "LibreTrainSim",
@@ -57,6 +56,7 @@
       "cover_image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202407/0401/670c294ded3baf4fa11068db2ec6758c63f7daeb266a35a1.png",
       "download_url": "https://github.com/AppleTT5/Achers-Game-Launcher-Data/releases/download/LegacyLauncher/tl.zip",
       "executable_path": "MinecraftBundle/LL.exe",
+      "review": "https://raw.githubusercontent.com/AppleTT5/Achers-Game-Launcher-Data/main/reviews/minecraft.md",
       "size_mb": 120}
   ]
 }
