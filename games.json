@@ -22,6 +22,7 @@
       "cover_image_url": "https://елбрус.рус/data/images/games/large/0b45c7fe0b704434.jpeg",
       "download_url": "https://github.com/luanti-org/luanti/releases/download/5.16.1/luanti-5.16.1-win64.zip",
       "executable_path": "luanti-5.16.1-win64/bin/luanti.exe",
+      "review": "https://raw.githubusercontent.com/AppleTT5/Achers-Game-Launcher-Data/main/reviews/minecraft.md",
       "size_mb": 20},
     {
       "id": "LibreTrainSim",
