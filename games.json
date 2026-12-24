@@ -10,6 +10,7 @@
       "cover_image_url": "https://github.com/AppleTT5/Achers-Game-Launcher-Data/blob/main/img/Survalist.png?raw=true",
       "download_url": "https://github.com/AppleTT5/Achers-Game-Launcher-Data/releases/download/SurvalistV1.1.0/v0-2_Windows.zip",
       "executable_path": "SimpleMultiplayerSurvival.exe",
+      "review": "https://raw.githubusercontent.com/AppleTT5/Achers-Game-Launcher-Data/main/reviews/Survalist.md",
       "size_mb": 440},
     {
       "id": "Minetest",
